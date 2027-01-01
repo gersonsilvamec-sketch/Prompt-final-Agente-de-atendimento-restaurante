@@ -1,1 +1,4 @@
-# Prompt-final-Agente-de-atendimento-restaurante
+agente-atendimento-restaurante/
+│
+├── README.md
+└── prompt_agente_raspando_a_panela.md
